@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>TaskFlow</h1>
+        <p>Manage your projects easily</p>
+    </header>
+
+    <main>
+        <section class="create">
+            <h2>Create Project</h2>
+            <input id="projectTitle" placeholder="Project title">
+            <input id="projectDescription" placeholder="Description">
+            <button onclick="createProject()">Add Project</button>
+        </section>
+
+        <section>
+            <h2>My Projects</h2>
+            <div id="projects"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
